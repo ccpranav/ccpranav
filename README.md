@@ -100,11 +100,7 @@ Worked on cloud-based data pipelines at ZS Associates for the Merck analytics ec
 
 ---
 
-## 🐍 Contribution Graph
 
-![Snake animation](https://raw.githubusercontent.com/ccpranav/ccpranav/output/github-contribution-grid-snake-dark.svg)
-
----
 
 <p align="center">
   <i>Building, learning and improving one commit at a time. 🚀</i>
